@@ -1,8 +1,8 @@
 const fuelTypes = {
-  bencina93: { label: "Bencina 93", price: 1586 },
-  bencina95: { label: "Bencina 95", price: 1635 },
-  bencina97: { label: "Bencina 97", price: 1684 },
-  diesel: { label: "Diesel", price: 1581 },
+  bencina93: { label: "Bencina 93", price: 1623 },
+  bencina95: { label: "Bencina 95", price: 1674 },
+  bencina97: { label: "Bencina 97", price: 1723 },
+  diesel: { label: "Diesel", price: 1623 },
 };
 
 const teslaModels = {
